@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link rel="shortcut icon" href="https://i.pinimg.com/1200x/c1/b0/29/c1b029cc26075476e32dcdf5b649f672.jpg"
+        type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+</head>
+
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+
+            <div class="col col-md-6 col-lg-4">
+                <div class="justify-content-center">
+                    <a class="navbar-brand bg-danger text-light fw-bolder p-0 px-3 fs-3 m-0" href="#">
+                    Levove
+                </a>
+                </div>
+                
+                <div class="card p-4" id="sign-in-form">
+                    <h1 class="text-center fw-bold mb-1">Sign In</h1>
+                    <p class="text-center text-muted small mb-3">Access your saved builds and track your orders</p>
+
+                    <ul class="nav nav-tabs nav-underline mb-3 justify-content-center">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link text-secondary-emphasis text-center px-3">Sign In</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link text-secondary-emphasis">Create Account</a>
+                        </li>
+                    </ul>
+
+                    <form action="post">
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" />
+                        </div>
+                        <div class="mb-2">
+                            <label for="password" class="form-label">Password</label>
+                            <div class="input-group border-right-0">
+                                <input type="password" class="form-control border-right-0" id="password" />
+                                <button class="btn btn-outline-secondary border border-opacity-50 px-2 py-1 mx-lg-auto"
+                                    type="button" id="togglePassword">
+                                    Show
+                                </button>
+                            </div>
+                        </div>
+
+                        <a href="#" class="text-decoration-none small mb-2 d-block">Forget password?</a>
+
+                        <div class="mb-3">
+                            <input type="checkbox" class="form-check-input" id="remember" />
+                            <label for="remember" class="form-check-label">Remember me</label>
+                        </div>
+
+                        <button class="btn btn-dark w-100 mb-2" type="submit">
+                            Sign In
+                        </button>
+
+                        <p class="text-center small mb-0">Don't have an account?
+                            <a href="#" class="text-decoration-none text-body"><span><strong>Sign Up</strong></span></a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
