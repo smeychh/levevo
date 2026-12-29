@@ -4,8 +4,8 @@ Levevo is a responsive e-commerce storefront built purely with  **HTML5**, **Boo
 
 ## Live Demo
 
-- **GitHub Pages:** [https://smeychh.github.io/levevo/]
-- **Vercel:** `https://levevo.vercel.app/`
+- **GitHub Pages:** [https://smeychh.github.io/levevo/](https://smeychh.github.io/levevo/)
+- **Vercel:** [https://levevo.vercel.app/](https://levevo.vercel.app/)
 
 ## Features
 
