@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51" height="32" viewBox="0 0 51 32">
+  <g id="lenovo-servers-and-storage-icon" transform="translate(-472 -1861)">
+    <rect id="Rectangle_66" data-name="Rectangle 66" width="51" height="32" transform="translate(472 1861)" fill="silver" opacity="0"/>
+    <g id="lenovo-icon-server" transform="translate(483 1861)">
+      <path id="Fill-1" d="M43.483,8.368H40.1a.632.632,0,0,1,0-1.262h3.379a.632.632,0,0,1,0,1.262" transform="translate(-18.43 -3.317)" fill="#171717"/>
+      <path id="Fill-3" d="M43.483,26.526H40.1a.632.632,0,0,1,0-1.262h3.379a.632.632,0,1,1,0,1.262" transform="translate(-18.43 -11.79)" fill="#171717"/>
+      <path id="Fill-5" d="M43.483,45.473H40.1a.632.632,0,0,1,0-1.262h3.379a.632.632,0,1,1,0,1.262" transform="translate(-18.43 -20.634)" fill="#171717"/>
+      <path id="Fill-7" d="M6.158,8.1a.629.629,0,0,1-.632-.626V5.357a.632.632,0,1,1,1.262,0V7.471a.629.629,0,0,1-.632.626" transform="translate(-2.579 -2.204)" fill="#171717"/>
+      <path id="Fill-9" d="M10.9,8.112a.629.629,0,0,1-.632-.626V5.37a.632.632,0,0,1,1.262,0V7.485a.629.629,0,0,1-.632.626" transform="translate(-4.788 -2.218)" fill="#171717"/>
+      <path id="Fill-11" d="M16.422,8.112a.629.629,0,0,1-.632-.626V5.37a.632.632,0,0,1,1.262,0V7.485a.629.629,0,0,1-.632.626" transform="translate(-7.369 -2.218)" fill="#171717"/>
+      <path id="Fill-13" d="M21.159,8.112a.629.629,0,0,1-.632-.626V5.37a.632.632,0,0,1,1.262,0V7.485a.629.629,0,0,1-.632.626" transform="translate(-9.581 -2.218)" fill="#171717"/>
+      <path id="Fill-15" d="M6.159,27.059a.629.629,0,0,1-.632-.626V24.318a.632.632,0,0,1,1.262,0v2.115a.629.629,0,0,1-.632.626" transform="translate(-2.579 -11.06)" fill="#171717"/>
+      <path id="Fill-17" d="M10.9,27.059a.629.629,0,0,1-.632-.626V24.318a.632.632,0,0,1,1.262,0v2.115a.629.629,0,0,1-.632.626" transform="translate(-4.788 -11.06)" fill="#171717"/>
+      <path id="Fill-19" d="M16.422,27.059a.629.629,0,0,1-.632-.626V24.318a.632.632,0,0,1,1.262,0v2.115a.629.629,0,0,1-.632.626" transform="translate(-7.369 -11.06)" fill="#171717"/>
+      <path id="Fill-21" d="M21.159,27.059a.629.629,0,0,1-.632-.626V24.318a.632.632,0,0,1,1.262,0v2.115a.629.629,0,0,1-.632.626" transform="translate(-9.581 -11.06)" fill="#171717"/>
+      <path id="Fill-23" d="M6.159,45.217a.629.629,0,0,1-.632-.626V42.475a.632.632,0,0,1,1.262,0v2.116a.629.629,0,0,1-.632.626" transform="translate(-2.579 -19.536)" fill="#171717"/>
+      <path id="Fill-25" d="M10.9,45.217a.629.629,0,0,1-.632-.626V42.475a.632.632,0,0,1,1.262,0v2.116a.629.629,0,0,1-.632.626" transform="translate(-4.788 -19.536)" fill="#171717"/>
+      <path id="Fill-27" d="M16.422,45.217a.629.629,0,0,1-.632-.626V42.475a.632.632,0,0,1,1.262,0v2.116a.629.629,0,0,1-.632.626" transform="translate(-7.369 -19.536)" fill="#171717"/>
+      <path id="Fill-29" d="M21.159,45.217a.629.629,0,0,1-.632-.626V42.475a.632.632,0,0,1,1.262,0v2.116a.629.629,0,0,1-.632.626" transform="translate(-9.581 -19.536)" fill="#171717"/>
+      <g id="Fill-31-Clipped" transform="translate(25.261 8.421)">
+        <path id="Fill-31" d="M47.368,17.473H48.63V15.789H47.368Z" transform="translate(-47.368 -15.789)" fill="#171717"/>
+      </g>
+      <g id="Fill-33-Clipped" transform="translate(3.369 8.421)">
+        <path id="Fill-33" d="M6.316,17.473H7.578V15.789H6.316Z" transform="translate(-6.316 -15.789)" fill="#171717"/>
+      </g>
+      <g id="Fill-34-Clipped" transform="translate(3.369 18.525)">
+        <path id="Fill-34" d="M6.316,36.421H7.578V34.737H6.316Z" transform="translate(-6.316 -34.737)" fill="#171717"/>
+      </g>
+      <g id="Fill-35-Clipped" transform="translate(25.261 18.525)">
+        <path id="Fill-35" d="M47.368,36.421H48.63V34.737H47.368Z" transform="translate(-47.368 -34.737)" fill="#171717"/>
+      </g>
+      <g id="Fill-36-Clipped" transform="translate(0 0)">
+        <path id="Fill-36" d="M1.272,7.161h27.35v-5.9H1.272ZM29.254,8.421H.636A.635.635,0,0,1,0,7.788V.632A.635.635,0,0,1,.636,0H29.254a.635.635,0,0,1,.636.632V7.794a.635.635,0,0,1-.636.632Z" transform="translate(0 0)" fill="#171717"/>
+      </g>
+      <g id="Fill-37-Clipped" transform="translate(0 19.781)">
+        <path id="Fill-37" d="M1.272,44.256h27.35V38.368H1.272Zm27.982,1.265H.636A.635.635,0,0,1,0,44.892V37.73A.633.633,0,0,1,.636,37.1H29.254a.633.633,0,0,1,.636.632v7.161a.635.635,0,0,1-.636.632Z" transform="translate(0 -37.098)" fill="#171717"/>
+      </g>
+      <g id="Fill-38-Clipped" transform="translate(0 10.099)">
+        <path id="Fill-38" d="M1.272,26.1h27.35V20.21H1.272Zm27.982,1.263H.636A.635.635,0,0,1,0,26.734V19.572a.633.633,0,0,1,.636-.632H29.254a.633.633,0,0,1,.636.632v7.161a.635.635,0,0,1-.636.632Z" transform="translate(0 -18.94)" fill="#171717"/>
+      </g>
+      <g id="Fill-39-Clipped" transform="translate(3.369 28.208)">
+        <path id="Fill-39" d="M28.2,52.9v2.452H7.584V52.9H6.316v3.124a.652.652,0,0,0,.635.669H28.837a.652.652,0,0,0,.635-.669V52.9Z" transform="translate(-6.316 -52.895)" fill="#171717"/>
+      </g>
+    </g>
+  </g>
+</svg>

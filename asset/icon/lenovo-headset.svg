@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51" height="32" viewBox="0 0 51 32">
+  <defs>
+    <clipPath id="clip-lenovo-headset-pure-dark-51x32">
+      <rect width="51" height="32"/>
+    </clipPath>
+  </defs>
+  <g id="lenovo-headset-pure-dark-51x32" clip-path="url(#clip-lenovo-headset-pure-dark-51x32)">
+    <g id="lenovo-headset-pure-dark" transform="translate(8.62 0.48)">
+      <path id="Path_82" data-name="Path 82" d="M9.6,22.415h-.97V17.171c-.239-.026-.491-.052-.608-.052H7.328a5.166,5.166,0,0,0-4.978,5.2H1.38A6.142,6.142,0,0,1,7.328,16.15H8.02c.317,0,1.067.1,1.151.11l.42.058v6.1Z" transform="translate(0 -5.702)" stroke="#000" stroke-width="0.8"/>
+      <path id="Path_83" data-name="Path 83" d="M8.02,31.7H7.328A6.147,6.147,0,0,1,1.38,25.531h.97a5.162,5.162,0,0,0,4.978,5.2H8.02c.116,0,.362-.026.608-.052V25.44H9.6v6.1l-.42.058c-.084.013-.834.11-1.151.11Z" transform="translate(0 -8.986)" stroke="#000" stroke-width="0.8"/>
+      <path id="Path_84" data-name="Path 84" d="M28.124,11.437A11.012,11.012,0,0,0,25.059,3.5,8.99,8.99,0,0,0,18.465.99h-.1A8.939,8.939,0,0,0,11.754,3.5,11.012,11.012,0,0,0,8.69,11.437H7.72a11.954,11.954,0,0,1,3.362-8.624A9.978,9.978,0,0,1,18.368.026h.084a10.067,10.067,0,0,1,7.28,2.786,11.987,11.987,0,0,1,3.362,8.618h-.97Z" transform="translate(-2.241 0)" stroke="#000" stroke-width="0.8"/>
+      <path id="Path_85" data-name="Path 85" d="M34.88,22.565h-.97v-6.1l.42-.058c.084-.013.834-.11,1.151-.11h.692a6.147,6.147,0,0,1,5.948,6.174h-.97a5.162,5.162,0,0,0-4.978-5.2h-.692c-.116,0-.362.026-.608.052v5.243Z" transform="translate(-11.499 -5.755)" stroke="#000" stroke-width="0.8"/>
+      <path id="Path_86" data-name="Path 86" d="M36.183,31.855h-.692c-.317,0-1.067-.1-1.151-.11l-.42-.058v-6.1h.97v5.243c.239.026.491.052.608.052h.692a5.166,5.166,0,0,0,4.978-5.2h.97a6.142,6.142,0,0,1-5.948,6.174Z" transform="translate(-11.503 -9.039)" stroke="#000" stroke-width="0.8"/>
+      <path id="Path_87" data-name="Path 87" d="M30.04,41.633v-.97A6.052,6.052,0,0,0,35.9,34.45h.97a7.019,7.019,0,0,1-6.827,7.183Z" transform="translate(-10.131 -12.171)" stroke="#000" stroke-width="0.8"/>
+      <path id="Path_88" data-name="Path 88" d="M27.449,45.842H22.07V41.95h5.379Zm-4.4-.97h3.439V42.92H23.046Z" transform="translate(-7.314 -14.822)" stroke="#000" stroke-width="0.8"/>
+    </g>
+  </g>
+</svg>
